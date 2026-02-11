@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0e110b;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 360px;
+  padding: 16px;
+}
+
+header h2 {
+  margin: 0 0 8px;
+}
+
+.room-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.create-team {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.create-team input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 18px;
+  border: none;
+}
+
+.create-team button {
+  padding: 10px 14px;
+  border-radius: 18px;
+  border: none;
+  background: gold;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.team {
+  border: 1px solid gold;
+  border-radius: 14px;
+  padding: 12px;
+  margin-top: 14px;
+}
+
+.team-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.members {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.member {
+  opacity: 0.9;
+}
+
+.leader {
+  color: gold;
+}
+
+.team-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.team-actions button {
+  flex: 1;
+  padding: 6px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.join {
+  background: gold;
+}
+
+.leave {
+  background: #555;
+  color: #fff;
+}
+
+.delete {
+  background: #aa2b2b;
+  color: #fff;
+}
